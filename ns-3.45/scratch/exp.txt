@@ -1,0 +1,7 @@
+monitor 10 sec
+
+1 Mbps data rate
+150 senders
+10 packets switch buffer size
+
+300p switch buffer size. with 10 sender, packet loss 2%, but with 250 senders, packet loss 37% 

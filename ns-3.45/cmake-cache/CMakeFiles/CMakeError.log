@@ -1,0 +1,101 @@
+Performing C++ SOURCE FILE Test HAVE_UINT128_T failed with the following output:
+Change Dir: /home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6uD1mK
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_801dc/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_801dc.dir/build.make CMakeFiles/cmTC_801dc.dir/build
+gmake[1]: Entering directory '/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6uD1mK'
+Building CXX object CMakeFiles/cmTC_801dc.dir/src.cxx.o
+/usr/bin/c++ -DHAVE_UINT128_T  -fPIE -std=c++20 -o CMakeFiles/cmTC_801dc.dir/src.cxx.o -c /home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6uD1mK/src.cxx
+/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6uD1mK/src.cxx: In function ‘int main()’:
+/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6uD1mK/src.cxx:4:18: error: ‘uint128_t’ was not declared in this scope; did you mean ‘uint8_t’?
+    4 |             if ((uint128_t *) 0) return 0;
+      |                  ^~~~~~~~~
+      |                  uint8_t
+/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6uD1mK/src.cxx:4:29: error: expected primary-expression before ‘)’ token
+    4 |             if ((uint128_t *) 0) return 0;
+      |                             ^
+/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6uD1mK/src.cxx:4:30: error: expected ‘)’ before numeric constant
+    4 |             if ((uint128_t *) 0) return 0;
+      |                ~             ^~
+      |                              )
+/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6uD1mK/src.cxx:5:25: error: ‘uint128_t’ was not declared in this scope; did you mean ‘uint8_t’?
+    5 |             if (sizeof (uint128_t)) return 0;
+      |                         ^~~~~~~~~
+      |                         uint8_t
+gmake[1]: *** [CMakeFiles/cmTC_801dc.dir/build.make:78: CMakeFiles/cmTC_801dc.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6uD1mK'
+gmake: *** [Makefile:127: cmTC_801dc/fast] Error 2
+
+
+Source file was:
+#include <stdint.h>
+       int main()
+         {
+            if ((uint128_t *) 0) return 0;
+            if (sizeof (uint128_t)) return 0;
+            return 1;
+         }
+
+Determining if files boost/asio.hpp exist failed with the following output:
+Change Dir: /home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-pe15IL
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_b878a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_b878a.dir/build.make CMakeFiles/cmTC_b878a.dir/build
+gmake[1]: Entering directory '/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-pe15IL'
+Building CXX object CMakeFiles/cmTC_b878a.dir/HAVE_BOOST_ASIO.cpp.o
+/usr/bin/c++   -fPIE -std=c++20 -o CMakeFiles/cmTC_b878a.dir/HAVE_BOOST_ASIO.cpp.o -c /home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-pe15IL/HAVE_BOOST_ASIO.cpp
+/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-pe15IL/HAVE_BOOST_ASIO.cpp:2:10: fatal error: boost/asio.hpp: No such file or directory
+    2 | #include <boost/asio.hpp>
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_b878a.dir/build.make:78: CMakeFiles/cmTC_b878a.dir/HAVE_BOOST_ASIO.cpp.o] Error 1
+gmake[1]: Leaving directory '/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-pe15IL'
+gmake: *** [Makefile:127: cmTC_b878a/fast] Error 2
+
+
+Source:
+/* */
+#include <boost/asio.hpp>
+
+
+int main(void){return 0;}
+
+Determining if files boost/units/quantity.hpp;boost/units/systems/si.hpp exist failed with the following output:
+Change Dir: /home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-tBRLrH
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_b996e/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_b996e.dir/build.make CMakeFiles/cmTC_b996e.dir/build
+gmake[1]: Entering directory '/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-tBRLrH'
+Building CXX object CMakeFiles/cmTC_b996e.dir/HAVE_BOOST_UNITS.cpp.o
+/usr/bin/c++   -fPIE -std=c++20 -o CMakeFiles/cmTC_b996e.dir/HAVE_BOOST_UNITS.cpp.o -c /home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-tBRLrH/HAVE_BOOST_UNITS.cpp
+/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-tBRLrH/HAVE_BOOST_UNITS.cpp:2:10: fatal error: boost/units/quantity.hpp: No such file or directory
+    2 | #include <boost/units/quantity.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_b996e.dir/build.make:78: CMakeFiles/cmTC_b996e.dir/HAVE_BOOST_UNITS.cpp.o] Error 1
+gmake[1]: Leaving directory '/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-tBRLrH'
+gmake: *** [Makefile:127: cmTC_b996e/fast] Error 2
+
+
+Source:
+/* */
+#include <boost/units/quantity.hpp>
+#include <boost/units/systems/si.hpp>
+
+
+int main(void){return 0;}
+
+Determining if the include file net/netmap_user.h exists failed with the following output:
+Change Dir: /home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-obZWmK
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_792b0/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_792b0.dir/build.make CMakeFiles/cmTC_792b0.dir/build
+gmake[1]: Entering directory '/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-obZWmK'
+Building C object CMakeFiles/cmTC_792b0.dir/CheckIncludeFile.c.o
+/usr/bin/cc   -fPIE -o CMakeFiles/cmTC_792b0.dir/CheckIncludeFile.c.o -c /home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-obZWmK/CheckIncludeFile.c
+/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-obZWmK/CheckIncludeFile.c:1:10: fatal error: net/netmap_user.h: No such file or directory
+    1 | #include <net/netmap_user.h>
+      |          ^~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_792b0.dir/build.make:78: CMakeFiles/cmTC_792b0.dir/CheckIncludeFile.c.o] Error 1
+gmake[1]: Leaving directory '/home/nafees/ns-allinone-3.45/ns-3.45/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-obZWmK'
+gmake: *** [Makefile:127: cmTC_792b0/fast] Error 2
+
+
+
